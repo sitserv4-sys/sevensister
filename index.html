@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seven Sisters Cuisine | Northeastern Restaurant in Durgapur</title>
+<meta name="description" content="Seven Sisters Cuisine is an authentic Northeastern restaurant in Durgapur. Momos, thukpa, Assamese and Naga food. Dine in, take away or order for delivery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, proud, welcoming; a neighbourhood restaurant with a story.
+   IDEA: a Naga shawl, black field with red and white bands, wrapping a bamboo steamer.
+   PICTURE: steamer of momos and a bowl of thukpa under hill silhouettes of the seven states.
+   COLOUR and TYPE: white ground, ink #181416, shawl red #b5212b, turmeric #e3a72f; Fraunces + Inter.
+   LAYOUT: full-width bands from nav to footer; menu tabs; booking form in one calm column. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141113);--ink:light-dark(#181416,#f3eeee);--mut:light-dark(#5d5558,#b9afb2);--line:light-dark(#e6e0e1,#352e31);--red:light-dark(#b5212b,#e0545c);--soft:light-dark(#fbf1f1,#2a1b1d);--gold:#e3a72f;--panel:light-dark(#f7f4f2,#1d191b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,3.8vw,44px);margin-bottom:10px}
+.lede{color:var(--mut);max-width:62ch;margin:0 0 30px;font-size:17px}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+.shawl{height:14px;background:repeating-linear-gradient(90deg,var(--red) 0 46px,#181416 46px 52px,#fff 52px 56px,#181416 56px 62px)}
+.btn{font:inherit;font-size:15px;font-weight:600;min-height:46px;padding:0 22px;border-radius:999px;border:2px solid var(--red);background:var(--red);color:#fff;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:12px 22px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{font-family:Fraunces,serif;font-weight:700;font-size:20px;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:10px}
+.brand i{width:16px;height:16px;border-radius:4px;background:var(--red);box-shadow:5px 5px 0 -1px var(--gold)}
+.links{display:flex;gap:4px 20px;flex-wrap:wrap;margin-left:auto;font-size:15px;align-items:center}
+.links a{color:var(--mut);text-decoration:none;padding:8px 0}.links a:hover{color:var(--red)}
+.links .btn{color:#fff;min-height:40px;padding:0 18px}
+@media(max-width:900px){.nav{position:static}.links{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap}.links a{flex:none}}
+</style>
+<nav class="nav" aria-label="Main"><div class="wrap">
+  <a class="brand" href="#home"><i></i>Seven Sisters Cuisine</a>
+  <div class="links">
+    <a href="#story">Our story</a><a href="#momos">Momos</a><a href="#thukpa">Thukpa</a><a href="#menu">Menu</a><a href="#states">Seven states</a><a href="#faq">FAQ</a><a href="#visit">Visit</a>
+    <a class="btn" href="#book">Book a table</a>
+  </div>
+</div></nav>
+
+<style>
+.hero{background:#181416;color:#f6f1f1;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kicker{color:var(--gold);font-weight:600;font-size:15px;margin:0 0 14px}
+.hero h1{font-size:clamp(38px,5.4vw,62px)}
+.hero p.sub{color:#d4cacc;font-size:18px;max-width:50ch;margin:20px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:10px 28px;flex-wrap:wrap;margin-top:30px;padding-top:20px;border-top:1px solid #3a3134;font-size:14px;color:#c4b8bb}
+.facts b{color:#fff;font-weight:600}
+.scene{position:relative;aspect-ratio:4/3.2;width:100%;margin:0;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scene figcaption{position:absolute;left:14px;bottom:14px;background:rgba(24,20,22,.82);color:#fff;font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;backdrop-filter:blur(4px)}
+.defs{position:absolute;width:0;height:0;overflow:hidden}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.scene{max-width:540px;margin:0 auto;order:-1}}
+</style>
+<header class="hero band" id="home">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Northeastern restaurant in Durgapur</p>
+      <h1>Seven Sisters Cuisine: the flavours of the Northeast, served in Durgapur</h1>
+      <p class="sub">Steamed momos, slow-simmered thukpa, Assamese fish tenga and smoky Naga pork, cooked the way they are at home in the hills. Dine in, take away or order for delivery.</p>
+      <div class="cta"><a class="btn" href="#book">Book a table</a><a class="btn ghost" href="#menu">See the menu</a></div>
+      <div class="facts"><span><b>7</b> states on one menu</span><span><b>Veg and non-veg</b> momos</span><span><b>Dine in · Take away · Delivery</b></span></div>
+    </div>
+    <figure class="scene">
+      <img src="images/naga-smoked-pork.jpg" width="1400" height="933" alt="Naga smoked pork with bamboo shoot and axone served on a banana leaf at Seven Sisters Cuisine, Durgapur" fetchpriority="high">
+      <figcaption>Naga smoked pork with axone</figcaption>
+    </figure>
+  </div>
+  <svg class="defs" aria-hidden="true" focusable="false"><defs>
+    <linearGradient id="mo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf3"/><stop offset="1" stop-color="#e6d6c2"/></linearGradient>
+    <g id="momo"><ellipse cx="0" cy="8" rx="32" ry="9" fill="#000" opacity=".18"/><path d="M-32 4 C-30 -25 30 -25 32 4 C19 11 -19 11 -32 4Z" fill="url(#mo)"/><path d="M0 -21 C-6 -13 -9 -6 -11 2 M0 -21 C6 -13 9 -6 11 2 M0 -21 V2" stroke="#d3bfa5" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="0" cy="-22" r="4" fill="#f2e5d3"/></g>
+  </defs></svg>
+</header>
+<div class="shawl"></div>
+
+<style>
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.story p{margin:0 0 16px;max-width:62ch}
+.pillars{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.pillars li{display:grid;grid-template-columns:2.6rem minmax(0,1fr);gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.pillars b{font-family:Fraunces,serif;font-size:28px;line-height:1;color:var(--red)}
+.pillars h3{font-family:Inter,sans-serif;font-size:17px;font-weight:600;margin:0 0 4px}.pillars p{margin:0;color:var(--mut);font-size:15px}
+@media(max-width:820px){.story .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band story" id="story"><div class="wrap">
+  <div>
+    <h2>Authentic Northeastern cuisine, close to home</h2>
+    <p class="lede" style="margin-bottom:20px">Northeast India is known as the Seven Sisters: Assam, Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland and Tripura.</p>
+    <p>Each state has its own kitchen. Assam cooks light, tangy fish curries. Nagaland smokes its pork and seasons it with bamboo shoot, fermented soybean and the fiery raja mirchi chilli. In the hills, a bowl of thukpa or a basket of momos is everyday food.</p>
+    <p>Seven Sisters Cuisine brings these dishes to Durgapur. Students and professionals from the Northeast get a taste of home, and everyone else gets an easy way in, starting with a plate of momos.</p>
+  </div>
+  <ol class="pillars">
+    <li><b>1</b><div><h3>Cooked the home way</h3><p>Recipes and spice levels as they are made in the Northeast, not toned down into generic “Chinese” food.</p></div></li>
+    <li><b>2</b><div><h3>Real ingredients</h3><p>Bamboo shoot, axone, king chilli, black sesame and local herbs give each dish its true flavour.</p></div></li>
+    <li><b>3</b><div><h3>Easy to start with</h3><p>Not sure what to order? Begin with momos or thukpa, then work your way across the seven states.</p></div></li>
+  </ol>
+</div></section>
+
+<style>
+.sig{background:var(--panel)}
+.dishes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.dish{background:var(--bg);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.dish .art{background:#181416;aspect-ratio:2.2/1;position:relative}
+.dish .art svg,.dish .art img{position:absolute;inset:0;width:100%;height:100%}.dish .art img{object-fit:cover;object-position:center 55%}
+.dish .body{padding:24px 26px 26px}
+.dish h3{font-size:clamp(26px,3vw,34px);margin-bottom:8px}
+.dish p{margin:0 0 14px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{font-size:14px;background:var(--soft);padding:6px 12px;border-radius:999px}
+@media(max-width:820px){.dishes{grid-template-columns:1fr}}
+</style>
+<section class="band sig" id="signature"><div class="wrap">
+  <h2>Our two signature dishes</h2>
+  <p class="lede">The dishes Durgapur asks for most. Both come in veg and non-veg.</p>
+  <div class="dishes">
+    <article class="dish" id="momos">
+      <div class="art"><img src="images/momos.jpg" width="1300" height="867" loading="lazy" alt="Plate of steamed momos with red tomato-chilli chutney, served in Durgapur"></div>
+      <div class="body">
+        <h3>Momos in Durgapur</h3>
+        <p>Thin hand-folded wrappers, juicy fillings and a sharp tomato-chilli chutney on the side. Have them steamed, pan-fried or tossed in spicy jhol.</p>
+        <ul class="chips"><li>Veg</li><li>Chicken</li><li>Pork</li><li>Steamed</li><li>Fried</li><li>Jhol</li></ul>
+      </div>
+    </article>
+    <article class="dish" id="thukpa">
+      <div class="art"><img src="images/thukpa.jpg" width="896" height="1344" loading="lazy" alt="Bowl of chicken thukpa noodle soup with greens, carrot and coriander, served in Durgapur"></div>
+      <div class="body">
+        <h3>Thukpa in Durgapur</h3>
+        <p>A deep bowl of noodles in a slow-simmered broth with vegetables, herbs and a hit of chilli. Warming in winter, filling all year.</p>
+        <ul class="chips"><li>Veg</li><li>Chicken</li><li>Pork</li><li>Mild or spicy</li></ul>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}
+.tab{flex:none;font:inherit;font-size:15px;font-weight:500;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tab[aria-selected=true]{background:#181416;color:#fff;border-color:#181416}
+:root[data-theme=dark] .tab[aria-selected=true]{background:#f3eeee;color:#181416}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tab[aria-selected=true]{background:#f3eeee;color:#181416}}
+.mbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin:16px 0 8px}
+.veg{display:inline-flex;align-items:center;gap:10px;font-size:15px;cursor:pointer;min-height:44px}
+.veg input{width:20px;height:20px;accent-color:#1f7a34}
+.sample{font-size:13px;color:var(--mut)}
+.items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;border-top:2px solid var(--ink)}
+.items li{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.mark{width:16px;height:16px;border:2px solid;border-radius:3px;display:grid;place-items:center;margin-top:4px}
+.mark::after{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.mark.v{color:#1f7a34}.mark.n{color:#a3241f}
+.items h3{font-family:Inter,sans-serif;font-size:16px;font-weight:600;margin:0}
+.items p{margin:2px 0 0;font-size:14px;color:var(--mut)}
+.items .pr{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.items .st{font-size:12px;color:var(--red);font-weight:600;margin-left:6px;white-space:nowrap}
+.empty{padding:24px 0;color:var(--mut)}
+@media(max-width:760px){.items{grid-template-columns:1fr}}
+</style>
+<section class="band" id="menu"><div class="wrap">
+  <h2>The menu</h2>
+  <p class="lede">Dishes from across the seven states, grouped so it is easy to find your way around.</p>
+  <div class="tabs" role="tablist" id="tabs" aria-label="Menu sections"></div>
+  <div class="mbar">
+    <label class="veg"><input type="checkbox" id="vegonly"> Show vegetarian only</label>
+    <span class="sample">Sample menu and prices for the business plan, not final.</span>
+  </div>
+  <ul class="items" id="items"></ul>
+</div></section>
+
+<style>
+.states{background:#181416;color:#f6f1f1}
+.states .lede{color:#cfc5c7}
+.sgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#3a3134;border:1px solid #3a3134;border-radius:12px;overflow:hidden}
+.st7{background:#181416;padding:22px}
+.st7 .ph7{margin:-22px -22px 16px;aspect-ratio:4/3;overflow:hidden}.st7 .ph7 img{width:100%;height:100%;object-fit:cover;display:block}
+.st7 h3{font-size:22px;margin-bottom:6px;color:#fff}
+.st7 .d{color:var(--gold);font-weight:600;font-size:15px;margin:0 0 6px}
+.st7 p{margin:0;color:#cfc5c7;font-size:14px}
+.st7.cta{background:#b5212b;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.st7.cta p{color:#fff;font-size:16px}
+.st7.cta .btn{background:#fff;color:#b5212b;border-color:#fff;align-self:flex-start}
+@media(max-width:960px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.sgrid{grid-template-columns:1fr}}
+</style>
+<div class="shawl"></div>
+<section class="band states" id="states"><div class="wrap">
+  <h2>One menu, seven sisters</h2>
+  <p class="lede">A dish to try from each state, including Assamese food and Naga food that are hard to find anywhere else in Durgapur.</p>
+  <div class="sgrid" id="sgrid"></div>
+</div></section>
+<div class="shawl"></div>
+
+<style>
+.book .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.ways{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.ways li{padding:18px 0;border-bottom:1px solid var(--line)}
+.ways h3{font-family:Inter,sans-serif;font-size:17px;font-weight:600;margin:0 0 4px}.ways p{margin:0;color:var(--mut);font-size:15px}
+form{background:var(--panel);border-radius:14px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label.f{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{font:inherit;font-size:16px;font-weight:400;min-height:46px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:84px;resize:vertical}
+.err{color:var(--red);font-size:14px;min-height:1em;margin:0}
+.done{background:var(--bg);border:2px solid #1f7a34;border-radius:10px;padding:16px}
+.done h3{font-family:Inter,sans-serif;font-size:17px;margin:0 0 6px}.done p{margin:0 0 10px;font-size:15px}
+.demo{font-size:13px;color:var(--mut);margin:0}
+@media(max-width:820px){.book .wrap{grid-template-columns:1fr}}@media(max-width:480px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band book" id="book"><div class="wrap">
+  <div>
+    <h2>Book a table or order</h2>
+    <p class="lede">Planning dinner with friends or a family meal? Book ahead, especially on weekends.</p>
+    <ul class="ways">
+      <li><h3>Dine in</h3><p>Relaxed seating for couples, friends and families. Groups of 8 or more, please book.</p></li>
+      <li><h3>Take away</h3><p>Call ahead and collect your momos hot from the steamer.</p></li>
+      <li><h3>Northeastern food delivery in Durgapur</h3><p>Order through the restaurant or your usual food delivery app once the listing is live.</p></li>
+    </ul>
+  </div>
+  <form id="bf" novalidate>
+    <label class="f">Your name<input id="nm" autocomplete="name" required></label>
+    <label class="f">Phone number<input id="ph" type="tel" inputmode="tel" autocomplete="tel" required></label>
+    <div class="two">
+      <label class="f">Date<input id="dt" type="date" required></label>
+      <label class="f">Time<select id="tm"></select></label>
+    </div>
+    <label class="f">Guests<select id="gs"></select></label>
+    <label class="f">Anything we should know? (optional)<textarea id="nt" placeholder="Birthday, spice level, high chair…"></textarea></label>
+    <p class="err" id="er" aria-live="polite"></p>
+    <button class="btn" type="submit">Request booking</button>
+    <div id="out" aria-live="polite"></div>
+    <p class="demo">Demo form: requests are not sent anywhere yet. Connect it to WhatsApp or a booking service before launch.</p>
+  </form>
+</div></section>
+
+<style>
+.faq{background:var(--panel)}
+.faq .wrap{max-width:860px}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+details:first-of-type{border-top:2px solid var(--ink)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;font-weight:600;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--red);flex:none}details[open] summary::after{content:"–"}
+details p{margin:0 0 18px;color:var(--mut);max-width:66ch}
+</style>
+<section class="band faq" id="faq"><div class="wrap">
+  <h2>Questions people ask</h2>
+  <p class="lede">New to Northeastern food? Start here.</p>
+  <details><summary>What is Naga cuisine?</summary><p>Naga food comes from Nagaland. It is known for smoked meats, especially pork, cooked with bamboo shoot, axone (fermented soybean) and raja mirchi, one of the hottest chillies in the world. Dishes are usually boiled or smoked rather than fried, so the flavours are strong but clean.</p></details>
+  <details><summary>How is Assamese food different?</summary><p>Assamese cooking is lighter and uses fewer spices. Signature dishes include masor tenga, a tangy fish curry, khar, made with an alkaline ingredient, and pitika, mashed vegetables with mustard oil and green chilli.</p></details>
+  <details><summary>Is the food very spicy?</summary><p>Some dishes are, especially the Naga ones. Every hot dish is marked on the menu, and the kitchen can make most dishes mild. Just ask.</p></details>
+  <details><summary>Do you have vegetarian options?</summary><p>Yes. There are veg momos, veg thukpa, Assamese pitika and more. Tick “Show vegetarian only” on the menu to see them all.</p></details>
+  <details><summary>Where can I find Northeastern food near me in Durgapur?</summary><p>Seven Sisters Cuisine serves food from all seven Northeastern states under one roof. See the visit section below for the address and hours.</p></details>
+</div></section>
+
+<style>
+.visit .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.visit .c{padding:22px 22px 0 0}.visit .c+.c{padding-left:22px;border-left:1px solid var(--line)}
+.visit h3{font-size:22px;margin-bottom:10px}
+.visit p{margin:0 0 6px}
+.hrs{display:grid;grid-template-columns:auto auto;gap:4px 20px;justify-content:start;font-variant-numeric:tabular-nums}
+.hrs span:nth-child(odd){color:var(--mut)}
+.ph{color:var(--mut);font-style:italic}
+@media(max-width:820px){.visit .wrap{grid-template-columns:1fr}.visit .c,.visit .c+.c{padding:20px 0;border-left:0;border-bottom:1px solid var(--line)}}
+</style>
+<section class="band visit" id="visit">
+  <h2 class="wrap" style="display:block;margin-bottom:24px">Visit Seven Sisters Cuisine</h2>
+  <div class="wrap">
+    <div class="c"><h3>Address</h3><p>Durgapur, West Bengal</p><p class="ph">Street address to be added before launch</p></div>
+    <div class="c"><h3>Opening hours</h3><div class="hrs"><span>Mon–Fri</span><span>12:00–22:30</span><span>Sat–Sun</span><span>11:30–23:00</span></div><p class="sample" style="margin-top:8px">Sample hours.</p></div>
+    <div class="c"><h3>Contact</h3><p class="ph">Phone and WhatsApp to be added</p><p class="ph">Email to be added</p><p style="margin-top:10px"><a href="#book" class="btn">Book a table</a></p></div>
+  </div>
+</section>
+
+<style>
+footer{background:#181416;color:#b9adb0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;align-items:center}
+footer strong{color:#fff;font-family:Fraunces,serif;font-size:18px}
+footer a{color:#f6f1f1}
+</style>
+<div class="shawl"></div>
+<footer class="band" style="padding-block:30px"><div class="wrap">
+  <span><strong>Seven Sisters Cuisine</strong><br>Authentic Northeastern restaurant in Durgapur</span>
+  <span>Momos · Thukpa · Assamese food · Naga food</span>
+  <a href="#home">Back to top ↑</a>
+  <span style="flex-basis:100%;font-size:13px;color:#8f8487">Concept site. Food photos are placeholders sourced from the web; replace them with the restaurant’s own or licensed photos before launch.</span>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const menu={
+ "Momos":[["Veg steamed momos","Cabbage, carrot, onion and ginger",1,140],["Chicken steamed momos","Juicy minced chicken with spring onion",0,170],["Pork steamed momos","The classic hill-style momo",0,190],["Chicken fried momos","Steamed, then pan-fried till crisp",0,190],["Jhol momos","Momos in a spicy sesame and tomato broth",0,200,1],["Veg kothey","Half-fried, half-steamed dumplings",1,160]],
+ "Thukpa & soups":[["Veg thukpa","Noodles, vegetables and herb broth",1,160],["Chicken thukpa","Slow-simmered chicken broth with noodles",0,190],["Pork thukpa","Rich pork broth, greens and chilli",0,210],["Thenthuk","Hand-pulled flat noodle soup",0,200]],
+ "Assamese":[["Masor tenga","Tangy fish curry with tomato and lemon",0,260],["Aloo pitika","Mashed potato, mustard oil, onion, green chilli",1,110],["Duck with ash gourd","Assamese-style duck curry",0,340],["Khar","Traditional alkaline vegetable dish",1,150]],
+ "Naga":[["Smoked pork with bamboo shoot","The signature Naga dish",0,360,1],["Pork with axone","Fermented soybean, ginger and chilli",0,340,1],["Raja mirchi chicken","Chicken with king chilli",0,320,1],["Naga veg stew","Seasonal vegetables, light herb broth",1,180]],
+ "From the hills":[["Eromba (Manipur)","Mashed vegetables with fermented fish and chilli",0,180,1],["Jadoh (Meghalaya)","Red rice cooked with pork",0,260],["Bai (Mizoram)","Mild stew of greens and bamboo shoot",1,170],["Mui borok platter (Tripura)","Traditional Tripuri flavours with dried fish",0,280]],
+ "Rice & drinks":[["Steamed rice","Plain or sticky rice",1,60],["Black sesame chicken","Arunachal-style dry fry",0,280],["Assam tea","Strong, malty, with or without milk",1,40],["Lemon ginger tea","Hot honey-lemon with fresh ginger",1,50]]};
+const cats=Object.keys(menu);let cur=cats[0];
+const tabs=document.getElementById('tabs'),items=document.getElementById('items'),veg=document.getElementById('vegonly');
+tabs.innerHTML=cats.map((c,i)=>`<button class="tab" role="tab" id="t${i}" aria-selected="${i===0}">${esc(c)}</button>`).join('');
+const drawMenu=()=>{
+  const list=menu[cur].filter(x=>!veg.checked||x[2]);
+  items.innerHTML=list.length?list.map(([n,d,v,p,h])=>`<li><span class="mark ${v?'v':'n'}" title="${v?'Vegetarian':'Non-vegetarian'}" aria-label="${v?'Vegetarian':'Non-vegetarian'}"></span><div><h3>${esc(n)}${h?'<span class="st">Hot</span>':''}</h3><p>${esc(d)}</p></div><span class="pr">₹${p}</span></li>`).join(''):`<li class="empty" style="display:block">No vegetarian dishes in this section. Try Momos or Thukpa.</li>`;
+};
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;cur=b.textContent;tabs.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t===b));drawMenu()});
+tabs.addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;const t=[...tabs.children],i=t.findIndex(x=>x.getAttribute('aria-selected')==='true'),n=t[(i+(e.key==='ArrowRight'?1:t.length-1))%t.length];n.focus();n.click();n.scrollIntoView({block:'nearest',inline:'nearest'})});
+veg.addEventListener('change',drawMenu);drawMenu();
+
+const states=[["Assam","Masor tenga","Tangy fish curry, light and fresh.","masor-tenga.jpg","Assamese masor tenga, a tangy fish curry"],["Nagaland","Smoked pork","Bamboo shoot, axone and king chilli.","pork-bamboo-shoot.jpg","Naga pork with bamboo shoot and green chilli"],["Manipur","Eromba","Mashed vegetables, fermented fish, chilli.","eromba.jpg","Manipuri eromba topped with red onion and herbs"],["Meghalaya","Jadoh","Rice cooked with pork, served Khasi-style with sides.","jadoh-platter.jpg","Khasi platter with jadoh rice, pork and greens"],["Mizoram","Bai","Gentle stew of greens and bamboo shoot.","bai.jpg","Mizo bai, a vegetable stew with bamboo shoot and chilli"],["Tripura","Mui borok","Bold Tripuri flavours.","tripura-dish.jpg","A Tripuri mui borok dish served in a cast-iron skillet"],["Arunachal Pradesh","Thukpa","Noodle soup from the high hills.","chicken-thukpa.jpg","Chicken thukpa noodle soup with coriander and lime"]];
+document.getElementById('sgrid').innerHTML=states.map(([s,d,p,img,alt])=>`<div class="st7">${img?`<div class="ph7"><img src="images/${img}" alt="${alt}" loading="lazy" width="800" height="600"></div>`:''}<h3>${s}</h3><p class="d">${d}</p><p>${p}</p></div>`).join('')+`<div class="st7 cta"><p>Taste all seven in one visit with friends.</p><a class="btn" href="#book">Book a table</a></div>`;
+
+const pad=n=>String(n).padStart(2,'0'),now=new Date(),today=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+const dt=document.getElementById('dt');dt.min=today;dt.value=today;
+const tm=document.getElementById('tm');const slots=[];for(let h=12;h<=22;h++){for(const m of [0,30]){if(h===22&&m)continue;slots.push(`${pad(h)}:${pad(m)}`)}}
+tm.innerHTML=slots.map(s=>`<option${s==='20:00'?' selected':''}>${s}</option>`).join('');
+document.getElementById('gs').innerHTML=Array.from({length:12},(_,i)=>`<option value="${i+1}"${i===1?' selected':''}>${i+1} ${i?'guests':'guest'}</option>`).join('')+'<option value="13+">13 or more</option>';
+const f=document.getElementById('bf'),er=document.getElementById('er'),out=document.getElementById('out');
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const nm=document.getElementById('nm').value.trim(),ph=document.getElementById('ph').value.replace(/\s/g,''),gs=document.getElementById('gs').value,nt=document.getElementById('nt').value.trim();
+  if(!nm){er.textContent='Please add your name.';return}
+  if(!/^\+?\d{10,13}$/.test(ph)){er.textContent='Please add a valid 10-digit phone number.';return}
+  if(!dt.value||dt.value<today){er.textContent='Please pick today or a later date.';return}
+  er.textContent='';
+  const d=new Date(dt.value+'T00:00').toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'});
+  const msg=`Table request at Seven Sisters Cuisine: ${nm}, ${gs} guest(s), ${d} at ${tm.value}. Phone ${ph}.${nt?' Note: '+nt:''}`;
+  out.innerHTML=`<div class="done"><h3>Booking request ready</h3><p>${esc(msg)}</p><button type="button" class="btn ghost" id="cp">Copy request</button> <span id="cpd" class="sample"></span></div>`;
+  document.getElementById('cp').addEventListener('click',async()=>{const s=document.getElementById('cpd');try{await navigator.clipboard.writeText(msg);s.textContent='Copied'}catch(x){s.textContent='Copy not allowed here'}});
+});
+}
+</script>
+</body>
+</html>
